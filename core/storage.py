@@ -21,3 +21,8 @@ def save_courses(courses: list[Course]) -> None:
 
 def get_course(courses: list[Course], course_id: str) -> Course | None:
     return next((c for c in courses if c.id == course_id), None)
+
+def delete_course(courses: list[Course], course_id: str) -> None:
+    """Removes a course by ID and saves the updated list."""
+    updated = [c for c in courses if c.id != course_id]
+    save_courses(updated)

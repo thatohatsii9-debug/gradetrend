@@ -132,7 +132,13 @@
     },
     {
       "id": "2990282a",
-      "name": "Algebra",
+      "name": "Mechanics",
+      "target_grade": 90.0,
+      "assignments": []
+    },
+    {
+      "id": "fe3920cb",
+      "name": "Calculus",
       "target_grade": 90.0,
       "assignments": []
     }
