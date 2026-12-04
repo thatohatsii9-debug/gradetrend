@@ -1,0 +1,36 @@
+{
+  "Algebra": [
+    {
+      "Assignment": "Test 1",
+      "Score": 89.0,
+      "Out of": 100.0,
+      "Weight (%)": 10.0
+    },
+    {
+      "Assignment": "Test 2",
+      "Score": 45.0,
+      "Out of": 100.0,
+      "Weight (%)": 10.0
+    },
+    {
+      "Assignment": "test 3",
+      "Score": 65.0,
+      "Out of": 100.0,
+      "Weight (%)": 40.0
+    }
+  ],
+  "Data Structures": [
+    {
+      "Assignment": "Test 1",
+      "Score": 99.0,
+      "Out of": 100.0,
+      "Weight (%)": 40.0
+    },
+    {
+      "Assignment": "Test 2",
+      "Score": 78.0,
+      "Out of": 100.0,
+      "Weight (%)": 20.0
+    }
+  ]
+}
