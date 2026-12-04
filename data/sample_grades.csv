@@ -1,0 +1,13 @@
+course,category,assignment,grade,weight,date,credits
+Algebra II,STEM,Quiz 1,78,1,2026-09-10,1
+Algebra II,STEM,Unit Test 1,84,2,2026-09-24,1
+Algebra II,STEM,Quiz 2,88,1,2026-10-08,1
+Biology,STEM,Lab Report 1,91,1,2026-09-12,1
+Biology,STEM,Unit Test 1,86,2,2026-09-28,1
+Biology,STEM,Lab Report 2,94,1,2026-10-14,1
+English Literature,Humanities,Essay 1,82,2,2026-09-15,1
+English Literature,Humanities,Reading Quiz,89,1,2026-10-01,1
+English Literature,Humanities,Essay 2,91,2,2026-10-18,1
+World History,Humanities,Source Analysis,76,1,2026-09-18,1
+World History,Humanities,Unit Test 1,83,2,2026-10-04,1
+World History,Humanities,Project,88,2,2026-10-20,1

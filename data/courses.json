@@ -1,0 +1,140 @@
+{
+  "courses": [
+    {
+      "id": "e3eb47df",
+      "name": "Algebra II",
+      "target_grade": 90.0,
+      "assignments": [
+        {
+          "name": "Quiz 1",
+          "weight": 1.0,
+          "score": null,
+          "category": "STEM",
+          "date": "2026-09-10",
+          "id": "ac6d0d46"
+        },
+        {
+          "name": "Unit Test 1",
+          "weight": 2.0,
+          "score": null,
+          "category": "STEM",
+          "date": "2026-09-24",
+          "id": "106d7fea"
+        },
+        {
+          "name": "Quiz 2",
+          "weight": 1.0,
+          "score": null,
+          "category": "STEM",
+          "date": "2026-10-08",
+          "id": "7a9ccae0"
+        }
+      ]
+    },
+    {
+      "id": "78829722",
+      "name": "Biology",
+      "target_grade": 90.0,
+      "assignments": [
+        {
+          "name": "Lab Report 1",
+          "weight": 1.0,
+          "score": null,
+          "category": "STEM",
+          "date": "2026-09-12",
+          "id": "5c68e82a"
+        },
+        {
+          "name": "Unit Test 1",
+          "weight": 2.0,
+          "score": null,
+          "category": "STEM",
+          "date": "2026-09-28",
+          "id": "284a3fd4"
+        },
+        {
+          "name": "Lab Report 2",
+          "weight": 1.0,
+          "score": null,
+          "category": "STEM",
+          "date": "2026-10-14",
+          "id": "8aad81bc"
+        }
+      ]
+    },
+    {
+      "id": "f2c5ed1b",
+      "name": "English Literature",
+      "target_grade": 90.0,
+      "assignments": [
+        {
+          "name": "Essay 1",
+          "weight": 2.0,
+          "score": null,
+          "category": "Humanities",
+          "date": "2026-09-15",
+          "id": "a4ed1a7f"
+        },
+        {
+          "name": "Reading Quiz",
+          "weight": 1.0,
+          "score": null,
+          "category": "Humanities",
+          "date": "2026-10-01",
+          "id": "9973beb9"
+        },
+        {
+          "name": "Essay 2",
+          "weight": 2.0,
+          "score": null,
+          "category": "Humanities",
+          "date": "2026-10-18",
+          "id": "76c93998"
+        }
+      ]
+    },
+    {
+      "id": "f3d59cb7",
+      "name": "World History",
+      "target_grade": 90.0,
+      "assignments": [
+        {
+          "name": "Source Analysis",
+          "weight": 1.0,
+          "score": null,
+          "category": "Humanities",
+          "date": "2026-09-18",
+          "id": "a296b664"
+        },
+        {
+          "name": "Unit Test 1",
+          "weight": 2.0,
+          "score": null,
+          "category": "Humanities",
+          "date": "2026-10-04",
+          "id": "d4ddf996"
+        },
+        {
+          "name": "Project",
+          "weight": 2.0,
+          "score": null,
+          "category": "Humanities",
+          "date": "2026-10-20",
+          "id": "c1eb5003"
+        }
+      ]
+    },
+    {
+      "id": "450b5b51",
+      "name": "Algebra",
+      "target_grade": 90.0,
+      "assignments": []
+    },
+    {
+      "id": "2990282a",
+      "name": "Algebra",
+      "target_grade": 90.0,
+      "assignments": []
+    }
+  ]
+}
