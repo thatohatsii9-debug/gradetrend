@@ -11,6 +11,12 @@
       "name": "Data Structures",
       "target_grade": 75.0,
       "assignments": []
+    },
+    {
+      "id": "1f3edaed",
+      "name": "Mechanics",
+      "target_grade": 75.0,
+      "assignments": []
     }
   ]
 }
