@@ -1,6 +1,8 @@
 # 📈 GradeTrend: Predictive Academic Performance Dashboard
 
-GradeTrend is a Streamlit-based dashboard that helps students track their grades, visualize their academic trends, and predict their final outcomes. 
+GradeTrend is a Streamlit-based dashboard that helps students track their grades, visualize their academic trends, and predict their final outcomes.
+![Project screenshot](screenshot.png)
+
 
 ## Features
 - **Live Projections:** Linear regression forecasting to predict your final grade.
